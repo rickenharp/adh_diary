@@ -182,7 +182,7 @@ GEM
       json (>= 2.7.2)
       rack-session
       zeitwerk (~> 2.6)
-    hanami-action (3.0.1)
+    hanami-action (3.0.3)
       dry-configurable (~> 1.4)
       dry-core (~> 1.0)
       hanami-utils (~> 3.0.0.rc)
