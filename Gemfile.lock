@@ -477,16 +477,16 @@ DEPENDENCIES
   dry-validation
   faraday (~> 2.13)
   gruff
-  hanami (~> 3.1.0.rc1)
-  hanami-action (~> 3.1.0.rc1)
-  hanami-assets (~> 3.1.0.rc1)
-  hanami-cli (~> 3.1.0.rc1)
-  hanami-db (~> 3.1.0.rc1)
-  hanami-reloader (~> 3.1.0.rc1)
-  hanami-router (~> 3.1.0.rc1)
-  hanami-rspec (~> 3.1.0.rc1)
-  hanami-view (~> 3.1.0.rc1)
-  hanami-webconsole (~> 3.1.0.rc1)
+  hanami (~> 3.1.0)
+  hanami-action (~> 3.1.0)
+  hanami-assets (~> 3.1.0)
+  hanami-cli (~> 3.1.0)
+  hanami-db (~> 3.1.0)
+  hanami-reloader (~> 3.1.0)
+  hanami-router (~> 3.1.0)
+  hanami-rspec (~> 3.1.0)
+  hanami-view (~> 3.1.0)
+  hanami-webconsole (~> 3.1.0)
   i18n (~> 1.14)
   irb
   launchy
