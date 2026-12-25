@@ -10,13 +10,13 @@ source "https://rubygems.org"
 # gem "hanami-router", "~> 3.0"
 # gem "hanami-view", "~> 3.0"
 
-gem "hanami", "~> 3.1.0.rc1"
-gem "hanami-cli", "~> 3.1.0.rc1"
-gem "hanami-action", "~> 3.1.0.rc1"
-gem "hanami-assets", "~> 3.1.0.rc1"
-gem "hanami-db", "~> 3.1.0.rc1"
-gem "hanami-router", "~> 3.1.0.rc1"
-gem "hanami-view", "~> 3.1.0.rc1"
+gem "hanami", "~> 3.1.0"
+gem "hanami-cli", "~> 3.1.0"
+gem "hanami-action", "~> 3.1.0"
+gem "hanami-assets", "~> 3.1.0"
+gem "hanami-db", "~> 3.1.0"
+gem "hanami-router", "~> 3.1.0"
+gem "hanami-view", "~> 3.1.0"
 
 gem "dry-types", "~> 1.7"
 gem "dry-validation"
@@ -48,7 +48,7 @@ gem "gruff"
 gem "ostruct"
 
 group :development do
-  gem "hanami-webconsole", "~> 3.1.0.rc1"
+  gem "hanami-webconsole", "~> 3.1.0"
   gem "amazing_print"
   gem "yard"
   gem "maruku"
@@ -64,11 +64,11 @@ group :development, :test do
 end
 
 group :cli, :development do
-  gem "hanami-reloader", "~> 3.1.0.rc1"
+  gem "hanami-reloader", "~> 3.1.0"
 end
 
 group :cli, :development, :test do
-  gem "hanami-rspec", "~> 3.1.0.rc1"
+  gem "hanami-rspec", "~> 3.1.0"
 end
 
 group :test do
