@@ -69,7 +69,7 @@ group :test do
   # Web integration
   gem "capybara"
   gem "rack-test"
-  gem "cuprite", "~> 0.17"
+  gem "cuprite", "~> 1.0"
 
   gem "mimemagic", "~> 0.4.3"
   gem "webmock", "~> 3.34.0"
