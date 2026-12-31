@@ -222,12 +222,12 @@ GEM
       concurrent-ruby (~> 1.0)
       dry-core (~> 1.0, < 2)
       dry-transformer (~> 1.0, < 2)
-    hanami-view (3.0.3)
+    hanami-view (3.1.0)
       dry-configurable (~> 1.4)
       dry-core (~> 1.0)
       dry-inflector (~> 1.0, < 2)
       temple (~> 0.10.0, >= 0.10.2)
-      tilt (~> 2.3)
+      tilt (~> 2.6)
       zeitwerk (~> 2.6)
     hanami-webconsole (3.0.1)
       better_errors (~> 2.10, >= 2.10.1)
@@ -533,7 +533,7 @@ GEM
     xpath (3.2.0)
       nokogiri (~> 1.8)
     yard (0.9.47)
-    zeitwerk (2.8.3)
+    zeitwerk (2.8.4)
 
 PLATFORMS
   aarch64-linux-gnu
