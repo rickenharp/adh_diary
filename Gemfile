@@ -2,14 +2,6 @@
 
 source "https://rubygems.org"
 
-# gem "hanami", "~> 3.0"
-# gem "hanami-cli", "~> 3.0"
-# gem "hanami-assets", "~> 3.0"
-# gem "hanami-action", "~> 3.0"
-# gem "hanami-db", "~> 3.0"
-# gem "hanami-router", "~> 3.0"
-# gem "hanami-view", "~> 3.0"
-
 gem "hanami", "~> 3.1.0"
 gem "hanami-cli", "~> 3.1.0"
 gem "hanami-action", "~> 3.1.0"
